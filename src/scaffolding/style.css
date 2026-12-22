@@ -6,8 +6,8 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  --sc-accent-color: #ff4c4c;
-  --sc-accent-color-transparent: #ff4c4c59;
+  --sc-accent-color: #32a838;
+  --sc-accent-color-transparent: #32a83859;
 }
 .layers {
   position: relative;
